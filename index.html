@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI 회의록 장비 (Plaud Note Pro) 시범 운영 안내문</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Noto Sans KR Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #f1f5f9;
+            color: #1e293b;
+            word-break: keep-all;
+        }
+
+        /* Canva-style Card Shadow & Border */
+        .canva-card {
+            background: #ffffff;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+            border: 1px solid #e2e8f0;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .gradient-header {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #2563eb 100%);
+        }
+
+        .badge-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 12px;
+            border-radius: 9999px;
+            font-weight: 700;
+            font-size: 0.85rem;
+        }
+
+        /* Print Style optimization */
+        @media print {
+            body {
+                background-color: #ffffff !important;
+                padding: 0 !important;
+            }
+            .canva-card {
+                box-shadow: none !important;
+                border: 1px solid #cbd5e1 !important;
+            }
+            .print-container {
+                max-width: 100% !important;
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+        }
+    </style>
+</head>
+<body class="py-8 px-4 sm:px-6 lg:px-8 min-h-screen">
+
+    <!-- 포스터 컨테이너 -->
+    <main class="max-w-4xl mx-auto print-container">
+        <div class="canva-card overflow-hidden">
+            
+            <!-- 헤더 배너 -->
+            <header class="gradient-header text-white p-8 sm:p-10 relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 opacity-10 text-9xl">
+                    <i class="fa-solid fa-microchip"></i>
+                </div>
+                <div class="relative z-10">
+                    <div class="flex items-center justify-between flex-wrap gap-2 mb-4">
+                        <span class="badge-pill bg-sky-400 text-slate-900 shadow-sm">
+                            <i class="fa-solid fa-rocket mr-1.5"></i>CA 조직문화 개선과제#3
+                        </span>
+                    </div>
+
+                    <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black leading-tight tracking-tight mb-6">
+                        🚀 AI 회의록 장비 대여 시범 운영 안내 <br>
+                    </h1>
+                    
+                    <p class="text-slate-200 text-sm sm:text-base leading-relaxed font-light mt-4 bg-white/10 backdrop-blur-md p-5 rounded-xl border border-white/10">
+                   <strong>[조직문화 개선과제#3 - 업무 효율 제고를 위한 전사 업무 간소화]</strong>의 일환으로, 회의 내용을 일일이 기록해야 하는 부담을 줄이고 회의와 논의 자체에 더욱 집중할 수 있도록 <strong>「AI 회의록 장비 대여 시스템」</strong>을 시범 운영합니다.
+<br>AI를 활용해 회의 주요 내용과 결정사항을 빠르게 기록·정리함으로써, 회의 후 후속 업무까지 보다 효율적으로 이어지는 효과를 기대하고 있습니다.
+                    </p>
+                </div>
+            </header>
+
+            <div class="p-6 sm:p-8 space-y-8">
+
+                <!-- 시범 운영 목적 안내 박스 -->
+                <section class="bg-blue-50 border-l-4 border-blue-600 p-5 rounded-r-xl">
+                    <div class="flex items-start gap-3">
+                        <div class="text-blue-600 text-xl mt-0.5">💡</div>
+                        <div class="space-y-2">
+                            <h3 class="font-bold text-blue-950 text-base sm:text-lg">시범 운영 목적</h3>
+                            <p class="text-slate-700 text-sm leading-relaxed">
+                                본 시범 운영은 이수앱지스 구성원 여러분께서 직접 AI 장비를 사용해 보고, 실제 업무 효율 개선에 도움이 되는지 체감하고 확인해 볼 수 있도록 기획되었습니다. 시범 운영 기간 동안의 활용도와 업무 개선 효과를 분석하여, 향후 전사 확대 운영 및 장비 추가 도입 여부를 검토할 예정입니다.
+                            </p>
+                            <p class="text-blue-900 font-semibold text-sm pt-1">
+                                장비는 판교 연구소 2대, 용인공장 1대 구비해 두었으니, 필요한 업무에 적극적으로 대여해 활용해 보세요! 👏
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 1. 시범 운영 개요 (하단 가로형 장비 소개 섹션 추가) -->
+                <section class="canva-card p-6 border-slate-200 bg-slate-50/50">
+                    <div class="flex items-center gap-2 mb-4 pb-2 border-b border-slate-200">
+                        <span class="text-xl">✒️</span>
+                        <h2 class="font-bold text-slate-900 text-lg">1. 시범 운영 개요</h2>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-sm text-slate-700 mb-4">
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs">
+                            <span class="font-bold text-slate-900 block mb-1">📅 운영 기간</span>
+                            <span class="text-slate-800 font-medium">2026.08.12 (수) ~ 2026.09.11 (금) <span class="text-xs text-slate-500">(약 4주간)</span></span>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-slate-200/80 shadow-xs">
+                            <span class="font-bold text-slate-900 block mb-1.5">📍 장비 보관 & 운영 지원 부서</span>
+                            <div class="space-y-1 text-xs sm:text-sm">
+                                <p><strong class="text-blue-700">[판교 연구소]</strong> 연구지원파트 (2대)</p>
+                                <p><strong class="text-blue-700">[용인 공장]</strong> 생산지원팀 (1대)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 개요 섹션 최하단부 가로형 장비 소개 섹션 (안 A 반영) -->
+                    <div class="bg-white p-4 rounded-xl border border-blue-200/80 shadow-xs">
+                        <span class="font-bold text-slate-900 block mb-1 flex items-center gap-1.5 text-xs sm:text-sm">
+                            🎙️ 시범 운영 장비: <span class="text-blue-700 font-extrabold">Plaud Note Pro (AI 기록 도구)</span>
+                        </span>
+                        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+                            - 음성을 고음질로 녹음하고, 전용 AI 앱을 통해 음성을 텍스트로 변환하여 회의 내용의 핵심을 요약해 주는 스마트 기록 장비<br>
+                           - 주요 AI 기능: 화자 자동 식별(발언자 구분), 다양한 AI 템플릿(회의록·마인드맵 등), 결정사항 및 액션 아이템 자동 추출
+                        </p>
+                    </div>
+                </section>
+
+                <!-- 2. 대여 및 이용 수칙 -->
+                <section class="canva-card p-6 border-slate-200 bg-slate-50/50">
+                    <!-- 대제목 -->
+                    <div class="flex items-center gap-2 mb-5 pb-2 border-b border-slate-200">
+                        <span class="text-xl">🗓️</span>
+                        <h2 class="font-bold text-slate-900 text-lg">2. 대여 및 이용 수칙</h2>
+                    </div>
+
+                    <div class="space-y-6">
+                        <!-- 통일 소제목 1: 이용 절차 -->
+                        <div>
+                            <h3 class="font-bold text-slate-900 text-base flex items-center gap-2 mb-3">
+                                <span>📌</span> 이용 절차
+                            </h3>
+                            
+                            <!-- 이용 절차 Visual Step (Step 1~4) -->
+<div class="grid grid-cols-4 gap-1.5 bg-white p-3 rounded-xl border border-slate-200 text-center text-xs sm:text-sm font-bold text-slate-800 shadow-xs">
+    <div class="bg-blue-50/80 p-2 rounded-lg border border-blue-100">
+        <span class="text-blue-600 block text-[10px] sm:text-[11px] font-semibold">Step 1</span> 사전 예약
+    </div>
+    <div class="bg-blue-50/80 p-2 rounded-lg border border-blue-100">
+        <span class="text-blue-600 block text-[10px] sm:text-[11px] font-semibold">Step 2</span> 장비 수령
+    </div>
+    <div class="bg-blue-50/80 p-2 rounded-lg border border-blue-100">
+        <span class="text-blue-600 block text-[10px] sm:text-[11px] font-semibold">Step 3</span> 사용
+    </div>
+    <div class="bg-blue-50/80 p-2 rounded-lg border border-blue-100">
+        <span class="text-blue-600 block text-[10px] sm:text-[11px] font-semibold">Step 4</span> 반납
+    </div>
+</div>
+                        </div>
+
+                        <!-- 통일 소제목 2: 예약 방법 -->
+                        <div class="pt-5 border-t border-slate-200/80">
+                            <h3 class="font-bold text-slate-900 text-base flex items-center gap-2 mb-3">
+                                <span>📌</span> 예약 방법
+                            </h3>
+                            
+                            <div class="bg-white p-4 rounded-xl border border-slate-200 text-xs sm:text-sm text-slate-700">
+                                <ul class="space-y-2">
+                                    <li class="flex items-start gap-2">
+                                        <span class="text-blue-600 font-bold shrink-0">📍</span>
+                                        <div>
+                                            <strong>[판교 연구소]</strong> MS Teams '연구소' 채널 상단 <strong class="text-blue-600">[AI 회의록]</strong> 탭에서 사용시간 선택 후 예약
+                                        </div>
+                                    </li>
+                                    <li class="flex items-start gap-2 text-slate-500">
+                                        <span class="text-slate-400 font-bold shrink-0">📍</span>
+                                        <div>
+                                            <strong>[용인 공장]</strong> 예약 방법 향후 별도 공지 예정
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- 통일 소제목 3: 필수 이용 수칙 -->
+                        <div class="pt-5 border-t border-slate-200/80">
+                            <h3 class="font-bold text-slate-900 text-base flex items-center gap-2 mb-3">
+                                <span>📌</span> 필수 이용 수칙 (필수 준수!)
+                            </h3>
+                            
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
+        <h4 class="font-bold text-slate-900 flex items-center gap-1.5 text-xs sm:text-sm">
+            <i class="fa-regular fa-clock text-blue-600"></i> [예약 시간 설정]
+        </h4>
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            단순 회의 시간뿐만 아니라 <strong>[사용 전 연결] + [사용 후 연결해제 및 데이터 이관]</strong> 시간까지 고려하여 넉넉하게 설정해 주세요.
+        </p>
+        <p class="text-[11px] sm:text-xs text-slate-500 pt-0.5">※ 종일 사용, 사외 이동/외근 대여 시 사유 간단 기재</p>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
+        <h4 class="font-bold text-slate-900 flex items-center gap-1.5 text-xs sm:text-sm">
+            <i class="fa-solid fa-hand-holding-heart text-blue-600"></i> [배려와 매너 (독점 금지)]
+        </h4>
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            전사 도입 여부를 판단하기 위한 목적인 만큼 특정인/특정 팀의 장기 독점은 자제해 주시기 바라며, <strong>예약 시간 준수 반출 & 정시 반납 원칙</strong>을 준수해 주세요.
+        </p>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl border border-red-200 space-y-1.5">
+        <h4 class="font-bold text-red-900 flex items-center gap-1.5 text-xs sm:text-sm">
+            <i class="fa-solid fa-lock text-red-600"></i> [기밀 회의 사용 지양]
+        </h4>
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            사내 핵심 기술, 경영 정보 등 보안이 필요한 중요한 회의에서는 유출 예방을 위해 사용을 자제해 주세요.
+        </p>
+    </div>
+
+    <div class="bg-white p-4 rounded-xl border border-slate-200 space-y-1.5">
+        <h4 class="font-bold text-slate-900 flex items-center gap-1.5 text-xs sm:text-sm">
+            <i class="fa-solid fa-comments text-emerald-600"></i> [사전 양해 구하기]
+        </h4>
+        <p class="text-slate-600 text-xs sm:text-sm leading-relaxed">
+            AI 녹취 및 요약 기능 사용 시 회의 참석자 전원에게 사전 고지 및 동의 후 진행해 주세요.
+        </p>
+    </div>
+</div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 3. 사용 방법 -->
+                <section class="canva-card p-6 border-slate-200">
+                    <div class="flex items-center gap-2 mb-4 pb-2 border-b border-slate-200">
+                        <span class="text-xl">📱</span>
+                        <h2 class="font-bold text-slate-900 text-lg">3. 사용 방법</h2>
+                    </div>
+
+                    <!-- 앱 사전 설치 배너 -->
+                    <div class="bg-blue-50 border border-blue-200 p-3.5 rounded-xl mb-4 flex items-center gap-3 text-xs sm:text-sm shadow-sm">
+                        <span class="bg-blue-600 text-white font-bold px-2.5 py-1 rounded text-xs shrink-0 flex items-center gap-1">
+                            <i class="fa-solid fa-mobile-screen-button"></i> 사전 준비
+                        </span>
+                        <p class="text-slate-800 font-medium leading-relaxed">
+                            사용 전 본인 모바일(Android / iOS) 스토어에서 <strong class="text-blue-700 underline underline-offset-2">'Plaud: AI Note Taker'</strong> 앱을 미리 설치해 주세요.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm mb-4">
+                        <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                            <span class="bg-blue-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">1</span>
+                            <div>
+                                <strong class="text-slate-900 block mb-1">[녹취 시작]</strong>
+                                <p class="text-slate-600 text-xs sm:text-sm">회의 시작 시 Plaud 장비 버튼을 켜고 녹음 시작 <span class="text-blue-700 font-semibold">(모바일 앱 블루투스 연동)</span></p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-slate-50 p-4 rounded-xl border border-slate-200">
+                            <span class="bg-blue-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">2</span>
+                            <div>
+                                <strong class="text-slate-900 block mb-1">[AI 요약 및 이관]</strong>
+                                <p class="text-slate-600 text-xs sm:text-sm">회의 종료 후 Plaud 앱에서 회의록 생성/정리 <br> ➔ <span class="text-blue-700 font-semibold">텍스트 요약본 및 녹음 파일 PC/메일 추출</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="text-xs sm:text-sm text-slate-600 bg-blue-50/60 p-3 rounded-lg text-center font-medium">
+                        👉 <em>자세한 기기 및 앱 사용 가이드는 첨부된 <strong>[Plaud Note Pro 사용 매뉴얼]</strong>을 참고해 주세요!</em>
+                    </p>
+                </section>
+
+                <!-- 4. 반납 전 필수 체크리스트 (Security Check) -->
+<section class="canva-card p-6 border-2 border-amber-400 bg-amber-50/60 shadow-md">
+    <h3 class="font-bold text-amber-950 text-base mb-2 flex items-center gap-2">
+        <span class="text-xl">⚠️</span> 
+        <span>4. 반납 전 필수 체크리스트 (Security Check)</span>
+    </h3>
+    <p class="text-sm text-amber-800 mb-3 font-medium">다음 사용자의 원활한 이용과 사내 보안을 위해, 반납 전 아래 2가지 사항을 반드시 완료해 주세요.</p>
+    
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+        <div class="bg-white p-3.5 rounded-xl border border-amber-200 flex items-start gap-2.5 shadow-xs">
+            <span class="text-emerald-600 font-black text-lg leading-none">✅</span>
+            <div>
+                <strong class="text-slate-900 block text-xs sm:text-sm mb-0.5">[데이터 삭제]</strong>
+                <p class="text-sm text-slate-600">
+                    본체 및 Plaud 앱 내 녹음/요약 파일 <span class="font-bold text-slate-800">완전 삭제</span> <br>
+                    <span class="text-slate-500 font-normal">(휴지통 비우기 필수, 기기 내 장기 보관 금지)</span>
+                </p>
+            </div>
+        </div>
+
+        <div class="bg-white p-3.5 rounded-xl border border-amber-200 flex items-start gap-2.5 shadow-xs">
+            <span class="text-emerald-600 font-black text-lg leading-none">✅</span>
+            <div>
+                <strong class="text-slate-900 block text-xs sm:text-sm mb-0.5">[연결 해제]</strong>
+                <p class="text-sm text-slate-600">
+                    Plaud 앱에서 <span class="font-semibold text-slate-800">계정 로그아웃</span> <span class="text-slate-500 font-normal">(기기 연결 자동 해제)</span>
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+                <!-- 5. 이런 업무에 추천합니다! -->
+                <section class="canva-card p-6 border-slate-200 bg-gradient-to-br from-slate-50 to-blue-50/30">
+                    <div class="flex items-center gap-2 mb-4 pb-2 border-b border-slate-200">
+                        <span class="text-xl">💡</span>
+                        <h2 class="font-bold text-slate-900 text-lg">5. 이런 업무에 추천합니다!</h2>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+                        <!-- 1번: 팀 미팅 / 스터디 -->
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-blue-600 font-bold mb-1 flex items-center gap-1.5">
+                                <i class="fa-solid fa-users text-xs"></i> 팀 회의 / 스터디 / 업무 협의
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                자유로운 논의 내용 요약 및 키워드 정리
+                            </p>
+                        </div>
+
+                        <!-- 2번: 외부 업체 미팅 -->
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-blue-600 font-bold mb-1 flex items-center gap-1.5">
+                                <i class="fa-solid fa-handshake text-xs"></i> 외부 업체 / 파트너사 미팅
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                협의 내용 누락 방지 및 회의록 공유
+                            </p>
+                        </div>
+
+                        <!-- 3번: 학회/교육 -->
+                        <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                            <div class="text-blue-600 font-bold mb-1 flex items-center gap-1.5">
+                                <i class="fa-solid fa-graduation-cap text-xs"></i> 학회 / 세미나 / 교육
+                            </div>
+                            <p class="text-xs text-slate-600 leading-relaxed">
+                                장시간 강연 내용을 핵심 요약 및 데이터화
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+
+            <!-- 푸터 -->
+            <footer class="bg-slate-900 text-slate-400 text-xs p-6 text-center border-t border-slate-800">
+                <p class="font-medium text-slate-300">ISU ABXIS - CA 조직문화 개선과제 #3: 업무 효율 제고를 위한 전사 업무 간소화</p>
+                <p class="mt-1 text-slate-500">본 안내문은 사내 임직원의 업무 효율화를 지원하기 위해 제작되었습니다.</p>
+            </footer>
+
+        </div>
+    </main>
+
+</body>
+</html>
